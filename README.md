@@ -30,7 +30,7 @@
 
 ### 👋 About Me
 
-Backend-focused Senior Software Engineer with **4+ years** autonomously designing, securing, and shipping production systems across **global banking, pharmaceutical track & trace (GS1/EPCIS), enterprise e-signatures, remote online notarization, and workflow automation**.
+Backend-focused Senior Software Engineer with **5+ years** autonomously designing, securing, and shipping production systems across **global banking, pharmaceutical track & trace (GS1/EPCIS), enterprise e-signatures, remote online notarization, and workflow automation**.
 
 - 🌍 **Remote-First & Async-Native:** **2.5+ years 100% remote** experience (including leading up to 6 developers remotely) and distributed delivery across **US, EU, APAC, and India** time zones.
 - 🧭 **High Autonomy & Predictability:** End-to-end ownership from written design docs/RFCs through UAT stabilization and release — **100% Jira sprint predictability**, strict C1/C2 SLA ownership, and **EF SET C2 Proficient (77/100)** written/verbal communication.
